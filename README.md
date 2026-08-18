@@ -1,1 +1,3 @@
 # ctk353-practice-repo
+Shane McHale
+Portal. The mechanics of the portals themselves are discussed a little bit in the developer commentary, but seeing an actual deconstructed demonstration of how the technology works would be really interesting. I already know bits and pieces but nothing too in-depth, like they create a new collision around the portal, destroy and recreate certain objects when they go into the portals and retain their velocity (but not all), and repeat portal visuals when looking into a portal through a portal using a stencil buffer? but I don't understand what some of that means or how exactly it works in practice.
